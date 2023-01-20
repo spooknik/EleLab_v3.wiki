@@ -1,0 +1,5 @@
+This is a low cost, modular electronics lab system for hobbyists. The goal is make a function system for your testing equipment and have fun while learning something new. The customizable modules include fixed and variable power supplies, measurement tools, component testers, and best of all you can choose your layout. Everything is modular and you are encouraged to tinker to make Elelab suit your needs. Everything here is open source. I have made a set of modules already and am in the process of creating many more. PCB project files, Gerbers and Step files are all uploaded here for your customizing needs, while the finished modules are uploaded to Printables.com. New ideas or additions are always welcomed. 
+
+**Changes In V3** - I (Spooknik) have forked V3 from V2. V3 maintains compatibility with V2 but implements new features I wanted for my use case. Check out V2 and compare with V3, maybe you'll prefer one over the other 😅. Please support and give credit the original creator [Chrismettal](https://gitlab.com/Chrismettal). Also consider supporting their work with a [donation](https://gitlab.com/Chrismettal#donations). 
+
+
